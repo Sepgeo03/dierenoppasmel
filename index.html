@@ -923,6 +923,35 @@
             transform: scale(1.2);
         }
 
+        .carousel-dots-window {
+            position: relative;
+            overflow: hidden;
+            padding: 2px 0;
+        }
+
+        .carousel-dot-marker {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: var(--golden);
+            transform: translate(-50%, -50%) scale(1.2);
+            pointer-events: none;
+        }
+
+        .carousel-dots-track {
+            display: flex;
+            gap: 8px;
+        }
+
+        .carousel-dots-track .carousel-dot {
+            flex-shrink: 0;
+            transition: none;
+        }
+
+
         .testimonial-card {
             background: var(--white);
             border-radius: var(--radius);
@@ -1538,6 +1567,12 @@
                 <div class="reviews-carousel-track">
                     <div class="reviews-carousel-inner" id="carouselInner">
 
+                        <div class="reviews-carousel-slide"><div class="google-review-card"><svg class="google-icon" viewBox="0 0 24 24" width="20" height="20"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg><div class="review-header"><div class="review-avatar">I</div><div class="review-meta"><strong>Isabelle Bertozzi</strong><span>Google Review</span></div></div><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-text">Zeer tevreden. Melanie kent je hond en haar/zijn behoeften en zijn zo graag gezien.</p></div></div>
+                        <div class="reviews-carousel-slide"><div class="google-review-card"><svg class="google-icon" viewBox="0 0 24 24" width="20" height="20"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg><div class="review-header"><div class="review-avatar">J</div><div class="review-meta"><strong>Jean Verschueren</strong><span>Google Review</span></div></div><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-text">Voor Singha, onze Golden Retriever, is elk verblijf bij Mel een feest. De honden verblijven er in alle vrijheid en kunnen samen ravotten en zelfs zwemmen bij warm weer. Een echte aanrader!</p></div></div>
+                        <div class="reviews-carousel-slide"><div class="google-review-card"><svg class="google-icon" viewBox="0 0 24 24" width="20" height="20"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg><div class="review-header"><div class="review-avatar">N</div><div class="review-meta"><strong>Niels VDP</strong><span>Google Review</span></div></div><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-text">Mooie opvangen met mensen die weten waar ze mee bezig zijn.</p></div></div>
+                        <div class="reviews-carousel-slide"><div class="google-review-card"><svg class="google-icon" viewBox="0 0 24 24" width="20" height="20"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg><div class="review-header"><div class="review-avatar">A</div><div class="review-meta"><strong>a p</strong><span>Google Review</span></div></div><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-text">Topservice</p></div></div>
+                        <div class="reviews-carousel-slide"><div class="google-review-card"><svg class="google-icon" viewBox="0 0 24 24" width="20" height="20"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg><div class="review-header"><div class="review-avatar">F</div><div class="review-meta"><strong>fien George</strong><span>Google Review · Local Guide</span></div></div><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-text">Onze hond gaat er zeer graag, hij kan daar ravotten,spelen met andere honden, in de zomer zijn energie kwijt is het zwembad. Ons andrétje is Fan van dierenoppas Mel. Leuke foto's krijgen we ook doorgestuurd. Dankuwel 🥰. Ook aan huis worden onze 2 poezen en 2 schapen goed verzorgd.</p></div></div>
+                        <div class="reviews-carousel-slide"><div class="google-review-card"><svg class="google-icon" viewBox="0 0 24 24" width="20" height="20"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg><div class="review-header"><div class="review-avatar">Y</div><div class="review-meta"><strong>Yves VdS</strong><span>Google Review</span></div></div><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-text">Topper!!</p></div></div>
                         <div class="reviews-carousel-slide"><div class="google-review-card"><svg class="google-icon" viewBox="0 0 24 24" width="20" height="20"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg><div class="review-header"><div class="review-avatar">C</div><div class="review-meta"><strong>Celine Vermote</strong><span>Google Review</span></div></div><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-text">Mel is gewoon weg top, het is gewoon een 6* hotel voor de honden.</p></div></div>
                         <div class="reviews-carousel-slide"><div class="google-review-card"><svg class="google-icon" viewBox="0 0 24 24" width="20" height="20"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg><div class="review-header"><div class="review-avatar">P</div><div class="review-meta"><strong>Patrik Beelen</strong><span>Google Review</span></div></div><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-text">Super verzorging, mooi concept en een gelukkige hond als we hem gingen terug halen. Zeker en vast een aanrader.</p></div></div>
                         <div class="reviews-carousel-slide"><div class="google-review-card"><svg class="google-icon" viewBox="0 0 24 24" width="20" height="20"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg><div class="review-header"><div class="review-avatar">A</div><div class="review-meta"><strong>Annelies Baert</strong><span>Google Review</span></div></div><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-text">Ik heb Beau bruine labrador naar deze nieuwe oppas gedaan voor 6 zaterdagen, maar wat een plezier om telkens Beau zo enthousiast te zien als we aankomen. Ik zie dat ze er graag gaat. Maar ook telkens uitgeteld opweg naar huis. Een aanrader!!!!</p></div></div>
@@ -1991,7 +2026,9 @@
             });
         }, observerOptions);
 
-        document.querySelectorAll('.feature-card, .pricing-card, .testimonial-card, .google-review-card').forEach(function(el) {
+        // Review cards in the carousel are left out: they slide in from the side
+        // and the carousel clones them, so a fade-in would leave cards see-through.
+        document.querySelectorAll('.feature-card, .pricing-card, .testimonial-card').forEach(function(el) {
             el.style.opacity = '0';
             el.style.transform = 'translateY(24px)';
             el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
@@ -2042,21 +2079,74 @@
             inner.style.transition = 'none';
             inner.style.transform = 'translateX(-' + (currentIndex * slidePercent()) + '%)';
 
-            // Create dots
-            var totalDots = totalSlides;
-            for (var i = 0; i < totalDots; i++) {
-                var dot = document.createElement('button');
-                dot.className = dotClass + (i === 0 ? ' active' : '');
-                dot.setAttribute('aria-label', 'Ga naar slide ' + (i + 1));
-                dot.dataset.index = i;
-                dot.addEventListener('click', function() {
-                    if (isTransitioning) return;
-                    goToSlide(parseInt(this.dataset.index) + perView());
+            // Create dots. With maxDots set, a small window of dots is shown
+            // (Instagram style): the active dot stays in the middle and the row
+            // slides, so a new dot appears on one side and one leaves on the other.
+            var maxDots = config.maxDots && config.maxDots < totalSlides ? config.maxDots : 0;
+            var DOT_STEP = 18; // dot width 10px + gap 8px
+            var dotTrack = null;
+
+            if (maxDots) {
+                // one hidden dot on each side, so a dot can slide in from either side
+                var trackDots = maxDots + 2;
+                var windowEl = document.createElement('div');
+                windowEl.className = 'carousel-dots-window';
+                windowEl.style.width = (maxDots * DOT_STEP - 8) + 'px';
+                dotTrack = document.createElement('div');
+                dotTrack.className = 'carousel-dots-track';
+                for (var t = 0; t < trackDots; t++) {
+                    var d = document.createElement('button');
+                    d.className = dotClass;
+                    d.setAttribute('aria-label', 'Ga naar review');
+                    d.dataset.offset = t - Math.floor(trackDots / 2);
+                    d.addEventListener('click', function() {
+                        var off = parseInt(this.dataset.offset);
+                        if (off !== 0 && !isTransitioning) goToSlide(currentIndex + off);
+                    });
+                    dotTrack.appendChild(d);
+                }
+                windowEl.appendChild(dotTrack);
+                // The brown (active) dot stays fixed in the middle; only the
+                // light dots underneath slide, so it never jumps around.
+                var marker = document.createElement('span');
+                marker.className = 'carousel-dot-marker';
+                marker.setAttribute('aria-hidden', 'true');
+                windowEl.appendChild(marker);
+                dotsContainer.appendChild(windowEl);
+                resetDotTrack();
+                dotTrack.addEventListener('transitionend', function(e) {
+                    if (e.target === dotTrack) resetDotTrack();
                 });
-                dotsContainer.appendChild(dot);
+            } else {
+                for (var i = 0; i < totalSlides; i++) {
+                    var dot = document.createElement('button');
+                    dot.className = dotClass + (i === 0 ? ' active' : '');
+                    dot.setAttribute('aria-label', 'Ga naar slide ' + (i + 1));
+                    dot.dataset.index = i;
+                    dot.addEventListener('click', function() {
+                        if (isTransitioning) return;
+                        goToSlide(parseInt(this.dataset.index) + perView());
+                    });
+                    dotsContainer.appendChild(dot);
+                }
+            }
+
+            // Back to the resting position: middle dot active, outer dots hidden
+            function resetDotTrack() {
+                dotTrack.style.transition = 'none';
+                dotTrack.style.transform = 'translateX(-' + DOT_STEP + 'px)';
+            }
+
+            function slideDots(step) {
+                if (!step) return;
+                var dir = step > 0 ? 1 : -1;
+                void dotTrack.offsetWidth; // apply the reset before animating
+                dotTrack.style.transition = 'transform 0.5s cubic-bezier(0.4, 0, 0.2, 1)';
+                dotTrack.style.transform = 'translateX(-' + (DOT_STEP + dir * DOT_STEP) + 'px)';
             }
 
             function updateDots() {
+                if (maxDots) return;
                 var realIndex = currentIndex - perView();
                 if (realIndex < 0) realIndex = totalSlides - 1;
                 if (realIndex >= totalSlides) realIndex = 0;
@@ -2069,6 +2159,7 @@
             function goToSlide(index) {
                 if (isTransitioning) return;
                 isTransitioning = true;
+                if (maxDots) slideDots(index - currentIndex);
                 currentIndex = index;
                 inner.style.transition = 'transform 0.5s cubic-bezier(0.4, 0, 0.2, 1)';
                 inner.style.transform = 'translateX(-' + (currentIndex * slidePercent()) + '%)';
@@ -2143,6 +2234,7 @@
             dotsId: 'carouselDots',
             carouselId: 'reviewsCarousel',
             dotClass: 'carousel-dot',
+            maxDots: 3,
             speed: 6000,
             getPerView: function() { return window.innerWidth <= 768 ? 1 : 3; }
         });
