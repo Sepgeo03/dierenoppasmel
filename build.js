@@ -253,7 +253,7 @@ async function build() {
 
   // Copy all static assets to dist
   const staticFiles = fs.readdirSync(__dirname).filter(f =>
-    f.endsWith('.png') || f.endsWith('.jpeg') || f.endsWith('.jpg') || f.endsWith('.webp') || f.endsWith('.mp4') || f === 'algemene-voorwaarden.html'
+    f.endsWith('.png') || f.endsWith('.jpeg') || f.endsWith('.jpg') || f.endsWith('.webp') || f.endsWith('.mp4') || f.endsWith('.pdf') || f === 'algemene-voorwaarden.html'
   );
   for (const file of staticFiles) {
     fs.copyFileSync(path.join(__dirname, file), path.join(__dirname, 'dist', file));
