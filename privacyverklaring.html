@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacyverklaring | Dierenoppas Mel</title>
+    <meta name="description" content="Privacyverklaring van Melta BV (Dierenoppas Mel): welke gegevens we verzamelen, waarom, en wat jouw rechten zijn.">
+    <link rel="stylesheet" href="fonts/fonts.css">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        :root {
+            --warm-cream: #FFF8F0;
+            --soft-peach: #FDEBD3;
+            --golden: #a7714b;
+            --golden-dark: #B8912E;
+            --warm-brown: #6B4226;
+            --dark-brown: #3E2415;
+            --sage-green: #7A9E7E;
+            --sage-light: #E8F0E9;
+            --text: #3E2415;
+            --text-light: #6B4226;
+            --white: #FFFFFF;
+            --shadow: 0 4px 20px rgba(62, 36, 21, 0.08);
+            --shadow-lg: 0 8px 40px rgba(62, 36, 21, 0.12);
+            --radius: 16px;
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Source Sans Pro', sans-serif;
+            color: var(--text);
+            background: var(--warm-cream);
+            line-height: 1.7;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Onest', sans-serif;
+            line-height: 1.3;
+        }
+
+        a { text-decoration: none; color: inherit; }
+
+        .container {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Navbar */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(255, 248, 240, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212, 168, 83, 0.15);
+            box-shadow: var(--shadow);
+        }
+
+        .navbar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-family: 'Onest', sans-serif;
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--warm-brown);
+        }
+
+        .nav-logo img {
+            height: 64px;
+            width: auto;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: var(--golden-dark);
+            transition: color 0.3s;
+        }
+
+        .back-link:hover { color: var(--golden); }
+
+        /* Content */
+        .terms-hero {
+            padding: 140px 0 60px;
+            background: linear-gradient(135deg, var(--warm-cream) 0%, var(--soft-peach) 50%, #fce4c4 100%);
+            text-align: center;
+        }
+
+        .terms-hero h1 {
+            font-size: clamp(2rem, 4vw, 3rem);
+            color: var(--dark-brown);
+            margin-bottom: 12px;
+        }
+
+        .terms-hero p {
+            font-size: 1.05rem;
+            color: var(--text-light);
+        }
+
+        .terms-content {
+            padding: 60px 0 100px;
+        }
+
+        .terms-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 48px;
+            box-shadow: var(--shadow);
+            max-width: 860px;
+            margin: 0 auto;
+        }
+
+        .terms-card h2 {
+            font-size: 1.5rem;
+            color: var(--dark-brown);
+            margin-top: 40px;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--soft-peach);
+        }
+
+        .terms-card h2:first-child {
+            margin-top: 0;
+        }
+
+        .terms-card p {
+            margin-bottom: 16px;
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        .terms-card ul {
+            margin-bottom: 16px;
+            padding-left: 24px;
+        }
+
+        .terms-card li {
+            margin-bottom: 8px;
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        .terms-card li::marker {
+            color: var(--golden);
+        }
+
+        .terms-card p a {
+            color: var(--golden-dark);
+            text-decoration: underline;
+        }
+
+        .terms-card strong {
+            color: var(--dark-brown);
+        }
+
+        .article-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 28px;
+            height: 28px;
+            background: var(--soft-peach);
+            border-radius: 50%;
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: var(--golden-dark);
+            margin-right: 8px;
+            flex-shrink: 0;
+        }
+
+        .terms-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 16px;
+        }
+
+        .terms-item p {
+            margin-bottom: 0;
+        }
+
+        /* Download contract */
+        .download-box {
+            max-width: 860px;
+            margin: 0 auto 32px;
+            background: var(--sage-light);
+            border-radius: var(--radius);
+            padding: 24px 32px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .download-box h3 {
+            font-size: 1.15rem;
+            color: var(--dark-brown);
+            margin-bottom: 4px;
+        }
+
+        .download-box p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+        }
+
+        .download-btn {
+            display: inline-block;
+            background: var(--golden);
+            color: var(--white);
+            font-weight: 600;
+            padding: 12px 24px;
+            border-radius: 50px;
+            white-space: nowrap;
+            transition: background 0.3s;
+        }
+
+        .download-btn:hover { background: var(--warm-brown); }
+
+        /* Footer */
+        .footer {
+            background: var(--dark-brown);
+            color: rgba(255,255,255,0.7);
+            padding: 32px 0;
+            text-align: center;
+        }
+
+        .footer a {
+            color: rgba(255,255,255,0.7);
+            transition: color 0.3s;
+        }
+
+        .footer a:hover { color: var(--golden); }
+
+        .footer-inner {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 24px;
+            flex-wrap: wrap;
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 768px) {
+            .terms-card { padding: 28px 20px; }
+            .terms-hero { padding: 120px 0 40px; }
+            .footer-inner { flex-direction: column; gap: 8px; }
+        }
+    </style>
+    <!-- Vercel Web Analytics -->
+    <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">
+                <img src="Logo.png" alt="Dierenoppas Mel logo">
+            </a>
+            <a href="index.html" class="back-link">&#8592; Terug naar home</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="terms-hero">
+        <div class="container">
+            <h1>Privacyverklaring</h1>
+            <p>Melta BV (Dierenoppas Mel) &middot; Laatst aangepast: 18 december 2026</p>
+        </div>
+    </section>
+
+    <!-- PRIVACY CONTENT -->
+    <section class="terms-content">
+        <div class="container">
+            <div class="terms-card">
+
+                <p>Wij vinden jouw privacy belangrijk. In deze verklaring lees je welke gegevens wij verzamelen, waarom we dat doen, hoe lang we ze bewaren en welke rechten je hebt. We volgen de Europese privacywet (AVG / GDPR).</p>
+
+                <h2>1. Wie is verantwoordelijk?</h2>
+                <p>
+                    <strong>Melta BV (Dierenoppas Mel)</strong><br>
+                    Elzentapstraat 4, 8630 Veurne, Belgi&euml;<br>
+                    Ondernemingsnummer (KBO/btw): BE&nbsp;0659.849.230<br>
+                    E-mail: <a href="mailto:dierenoppasmel@gmail.com">dierenoppasmel@gmail.com</a><br>
+                    Telefoon: 0496 15 75 94
+                </p>
+                <p>Heb je een vraag over je gegevens? Stuur ons gerust een e-mail.</p>
+
+                <h2>2. Welke gegevens verzamelen we?</h2>
+                <p><strong>Als je contact met ons opneemt</strong> (e-mail, telefoon, Instagram of Facebook): je naam, je contactgegevens en de inhoud van je bericht.</p>
+                <p><strong>Als je een verblijf of oppas boekt</strong> (via het verblijfscontract):</p>
+                <ul>
+                    <li>Jouw gegevens: naam, adres, telefoon/gsm en e-mail.</li>
+                    <li>Een contactpersoon die bereikbaar is tijdens je afwezigheid: naam en gsm-nummer. Vraag deze persoon even of het goed is dat je zijn of haar gegevens aan ons geeft.</li>
+                    <li>Gegevens over je huisdier: naam, ras, geboortedatum, geslacht, vachtkleur, chipnummer, voeding, medische info en medicatie, en bijzonderheden.</li>
+                    <li>Gegevens van je dierenarts.</li>
+                    <li>Gegevens voor de facturatie en betaling (bijvoorbeeld het voorschot).</li>
+                </ul>
+                <p><strong>Als je onze website bezoekt:</strong> zie punt 6 hieronder.</p>
+
+                <h2>3. Waarom gebruiken we je gegevens?</h2>
+                <ul>
+                    <li><strong>Om je vragen te beantwoorden en je reservatie te regelen.</strong> Basis: het voorbereiden en uitvoeren van onze overeenkomst met jou.</li>
+                    <li><strong>Om goed voor je huisdier te zorgen</strong> en jou, je contactpersoon of je dierenarts te bereiken als er iets is. Basis: uitvoering van de overeenkomst, en ons gerechtvaardigd belang om in noodgevallen snel te kunnen handelen.</li>
+                    <li><strong>Voor facturen en onze boekhouding.</strong> Basis: wettelijke verplichting.</li>
+                    <li><strong>Om de website veilig en goed te laten werken.</strong> Basis: ons gerechtvaardigd belang.</li>
+                </ul>
+                <p>We verkopen je gegevens nooit. We sturen je geen reclame zonder je toestemming.</p>
+
+                <h2>4. Met wie delen we je gegevens?</h2>
+                <p>We delen je gegevens alleen als het nodig is:</p>
+                <ul>
+                    <li><strong>Google</strong> (Gmail), voor onze e-mail.</li>
+                    <li><strong>Vercel</strong>, het bedrijf dat onze website host.</li>
+                    <li><strong>Onze boekhouder</strong>, voor facturen en de boekhouding.</li>
+                    <li><strong>Je dierenarts of een dierenarts in de buurt</strong>, als dat nodig is voor de gezondheid van je huisdier.</li>
+                    <li><strong>Overheidsdiensten</strong>, alleen als de wet ons dat verplicht.</li>
+                </ul>
+                <p>Google en Vercel zijn Amerikaanse bedrijven. Zij kunnen gegevens buiten de Europese Unie verwerken. Zij doen dat met de wettelijke bescherming die daarvoor geldt, zoals het EU-VS Data Privacy Framework of de standaardcontractbepalingen van de Europese Commissie.</p>
+
+                <h2>5. Hoe lang bewaren we je gegevens?</h2>
+                <ul>
+                    <li><strong>Berichten en vragen</strong> zonder reservatie: maximaal 1 jaar.</li>
+                    <li><strong>Gegevens uit het verblijfscontract</strong>: zolang je klant bij ons bent, en maximaal 3 jaar na het laatste verblijf. Zo hoef je niet alles opnieuw in te vullen als je terugkomt.</li>
+                    <li><strong>Facturen en boekhouding</strong>: 10 jaar, zoals de Belgische wet vraagt.</li>
+                </ul>
+                <p>Daarna verwijderen of vernietigen we je gegevens. Papieren contracten bewaren we veilig en vernietigen we op dezelfde manier.</p>
+
+                <h2>6. Onze website, cookies en statistieken</h2>
+                <ul>
+                    <li><strong>Geen trackingcookies.</strong> Onze website plaatst zelf geen cookies om je te volgen. Daarom zie je ook geen cookiebanner.</li>
+                    <li><strong>Bezoekersstatistieken.</strong> We gebruiken Vercel Web Analytics om te zien hoeveel mensen de site bezoeken en welke pagina&rsquo;s ze bekijken. Dit werkt zonder cookies en zonder dat we weten wie jij bent.</li>
+                    <li><strong>Technische gegevens.</strong> Zoals bij elke website ontvangt onze host (Vercel) technische gegevens, zoals je IP-adres en je browser. Dat is nodig om de pagina te tonen en de website te beveiligen.</li>
+                    <li><strong>Lettertypes.</strong> Onze lettertypes staan op onze eigen server. Er gaat daarvoor geen verbinding naar Google.</li>
+                    <li><strong>Google Maps.</strong> De kaart op onze website laadt pas als jij op &ldquo;Kaart laden&rdquo; klikt. Daarna krijgt Google gegevens zoals je IP-adres en kan Google cookies plaatsen. Lees hierover de <a href="https://policies.google.com/privacy?hl=nl" target="_blank" rel="noopener">privacyverklaring van Google</a>.</li>
+                    <li><strong>Links naar Google, Instagram en Facebook.</strong> Als je op zo&rsquo;n link klikt, ga je naar de website van dat bedrijf. Daar gelden hun eigen privacyregels.</li>
+                </ul>
+
+                <h2>7. Hoe beveiligen we je gegevens?</h2>
+                <p>We nemen redelijke maatregelen om je gegevens te beschermen. Alleen wij hebben toegang tot je gegevens. Onze website gebruikt een beveiligde verbinding (https).</p>
+
+                <h2>8. Jouw rechten</h2>
+                <p>Je hebt het recht om:</p>
+                <ul>
+                    <li>je gegevens in te kijken;</li>
+                    <li>foute gegevens te laten verbeteren;</li>
+                    <li>je gegevens te laten verwijderen, als we ze niet meer nodig hebben of niet meer mogen bewaren;</li>
+                    <li>het gebruik van je gegevens te laten beperken;</li>
+                    <li>bezwaar te maken tegen het gebruik op basis van ons gerechtvaardigd belang;</li>
+                    <li>je gegevens te krijgen in een gewoon digitaal formaat (overdraagbaarheid).</li>
+                </ul>
+                <p>Stuur hiervoor een e-mail naar <a href="mailto:dierenoppasmel@gmail.com">dierenoppasmel@gmail.com</a>. We antwoorden binnen 1 maand. Soms vragen we je om te bewijzen wie je bent.</p>
+
+                <h2>9. Een klacht indienen</h2>
+                <p>Ben je niet tevreden over hoe we met je gegevens omgaan? Laat het ons eerst weten, dan zoeken we samen een oplossing. Je kan ook een klacht indienen bij de Belgische Gegevensbeschermingsautoriteit:</p>
+                <p>
+                    Gegevensbeschermingsautoriteit<br>
+                    Drukpersstraat 35, 1000 Brussel<br>
+                    <a href="https://www.gegevensbeschermingsautoriteit.be" target="_blank" rel="noopener">www.gegevensbeschermingsautoriteit.be</a>
+                </p>
+
+                <h2>10. Wijzigingen</h2>
+                <p>We kunnen deze privacyverklaring aanpassen. De nieuwste versie staat altijd op deze pagina, met de datum van de laatste aanpassing bovenaan.</p>
+
+                <p style="margin-top: 40px;">
+                    <strong>Melta BV (Dierenoppas Mel)</strong><br>
+                    <a href="https://www.dierenoppasmel.com">www.dierenoppasmel.com</a>
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <span>&copy; 2026 Melta BV (Dierenoppas Mel) &middot; KBO/btw: BE&nbsp;0659.849.230</span>
+                <a href="index.html">Terug naar home</a>
+                <a href="algemene-voorwaarden.html">Algemene Voorwaarden</a>
+                <span>Gemaakt met &#128153; voor dieren</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
