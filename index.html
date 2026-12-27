@@ -5,10 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dierenoppas Mel | Huiselijke Hondenopvang in de Westhoek</title>
     <meta name="description" content="Luxe hondenhotel in een gezellige thuisomgeving in Veurne. Geen kennels, wel een omheinde tuin van 3.000m². Huiselijke hondenopvang, dierenoppas aan huis & trimsalon in de Westhoek.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&family=Onest:wght@400;500;600;700&display=swap">
-    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link rel="preload" as="font" type="font/woff2" href="fonts/onest-latin.woff2" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="fonts/source-sans-pro-400-latin.woff2" crossorigin>
+    <link rel="stylesheet" href="fonts/fonts.css">
     <style>
         /* ===== RESET & BASE ===== */
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -1374,6 +1373,38 @@
             margin-top: 8px;
         }
 
+        .reviews-source {
+            max-width: 620px;
+            margin: 20px auto 0;
+            text-align: center;
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        .map-consent {
+            min-height: 300px;
+            padding: 40px 24px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            background: var(--warm-cream);
+            color: var(--text);
+            text-align: center;
+        }
+
+        .map-consent strong { font-size: 1.15rem; color: var(--dark-brown); }
+        .map-consent p { font-size: 0.9rem; color: var(--text-light); max-width: 460px; }
+        .map-consent a:not(.btn) { text-decoration: underline; }
+
+        .map-consent-buttons {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
         .region-map {
             max-width: 800px;
             margin: 2rem auto 0;
@@ -1506,7 +1537,14 @@
 
         .footer li a:hover { color: var(--golden); }
 
+        .footer-legal {
+            font-size: 0.85rem;
+            margin-bottom: 24px;
+        }
+
         .footer-bottom {
+            flex-wrap: wrap;
+            gap: 12px 24px;
             border-top: 1px solid rgba(255,255,255,0.1);
             padding-top: 28px;
             display: flex;
@@ -1753,10 +1791,14 @@
                 <a href="https://www.google.com/search?q=Dierenoppas+Mel+Veurne+reviews" target="_blank" rel="noopener" class="btn btn-primary">
                     &#11088; Bekijk alle Google Reviews
                 </a>
-                <a href="https://search.google.com/local/writereview?placeid=PLACE_ID_HIER" target="_blank" rel="noopener" class="btn btn-secondary" id="writeReviewBtn">
+                <a href="https://search.google.com/local/writereview?placeid=ChIJrYyuSHqV3EcRAA0FVdVZTM0" target="_blank" rel="noopener" class="btn btn-secondary" id="writeReviewBtn">
                     &#9998; Schrijf een review
                 </a>
             </div>
+            <p class="reviews-source">
+                Een selectie van reviews die op Google zijn geschreven. We controleren niet zelf of de schrijver klant was.
+                Alle reviews, ook de minder goede, lees je op Google.
+            </p>
         </div>
     </section>
 
@@ -2087,16 +2129,18 @@
                 <span class="region-tag">Nieuwpoort</span>
             </div>
             <p class="region-note">Andere locatie? Vraag gerust &mdash; in overleg is veel mogelijk!</p>
-            <div class="region-map">
-                <iframe
-                    src="https://maps.google.com/maps?q=Dierenoppas+Mel+Veurne&z=15&output=embed"
-                    width="100%"
-                    height="400"
-                    style="border:0;"
-                    allowfullscreen=""
-                    loading="lazy"
-                    referrerpolicy="no-referrer-when-downgrade">
-                </iframe>
+            <div class="region-map" id="regionMap">
+                <div class="map-consent">
+                    <strong>&#128205; Elzentapstraat 4, 8630 Veurne</strong>
+                    <p>
+                        De kaart komt van Google. Als je ze toont, krijgt Google onder meer je IP-adres
+                        en kan Google cookies plaatsen. <a href="privacyverklaring.html#cookies">Meer info</a>
+                    </p>
+                    <div class="map-consent-buttons">
+                        <button type="button" class="btn btn-primary" id="showMap">Toon kaart</button>
+                        <a href="https://www.google.com/maps/search/?api=1&amp;query=Dierenoppas+Mel+Veurne&amp;query_place_id=ChIJrYyuSHqV3EcRAA0FVdVZTM0" target="_blank" rel="noopener" class="btn btn-secondary">Open in Google Maps</a>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -2176,9 +2220,15 @@
                     </ul>
                 </div>
             </div>
+            <p class="footer-legal">
+                Melta BV (Dierenoppas Mel) &middot; Elzentapstraat 4, 8630 Veurne &middot;
+                BTW BE&nbsp;0659.849.230 &middot; RPR Gent, afdeling Veurne &middot;
+                Erkend dierenpension HK&nbsp;40308282
+            </p>
             <div class="footer-bottom">
-                <span>&copy; 2025 Dierenoppas Mel. Alle rechten voorbehouden.</span>
+                <span>&copy; 2026 Dierenoppas Mel. Alle rechten voorbehouden.</span>
                 <a href="algemene-voorwaarden.html" style="color: rgba(255,255,255,0.7); text-decoration: underline;">Algemene Voorwaarden</a>
+                <a href="privacyverklaring.html" style="color: rgba(255,255,255,0.7); text-decoration: underline;">Privacyverklaring</a>
                 <a href="verblijfscontract.pdf" download style="color: rgba(255,255,255,0.7); text-decoration: underline;">Verblijfscontract (PDF)</a>
                 <span>Gemaakt door GS Digital</span>
             </div>
@@ -2271,6 +2321,21 @@
             }, { threshold: 0.6 });
             seen.observe(box);
         })();
+
+        // Google Maps pas laden na een klik (privacy)
+        document.getElementById('showMap').addEventListener('click', function() {
+            var frame = document.createElement('iframe');
+            frame.src = 'https://maps.google.com/maps?q=Dierenoppas+Mel+Veurne&z=15&output=embed';
+            frame.title = 'Kaart met de ligging van Dierenoppas Mel';
+            frame.width = '100%';
+            frame.height = '400';
+            frame.style.border = '0';
+            frame.style.display = 'block';
+            frame.allowFullscreen = true;
+            frame.referrerPolicy = 'no-referrer-when-downgrade';
+            document.getElementById('regionMap').replaceChildren(frame);
+            frame.focus();
+        });
 
         // ===== INFINITE CAROUSEL FACTORY =====
         function initInfiniteCarousel(config) {
