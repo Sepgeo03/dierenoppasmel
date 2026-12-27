@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dierenoppas Mel | Huiselijke Hondenopvang in de Westhoek</title>
-    <meta name="description" content="Luxe hondenhotel in een gezellige thuisomgeving in Veurne. Geen kennels, wel een omheinde tuin van 3.000m². Huiselijke hondenopvang & dierenoppas aan huis in de Westhoek.">
+    <meta name="description" content="Luxe hondenhotel in een gezellige thuisomgeving in Veurne. Geen kennels, wel een omheinde tuin van 3.000m². Huiselijke hondenopvang, dierenoppas aan huis & trimsalon in de Westhoek.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&family=Onest:wght@400;500;600;700&display=swap">
@@ -603,6 +603,162 @@
         @media (max-width: 480px) {
             .services-list-content { padding: 28px 20px; }
             .services-img { width: 160px; height: 160px; }
+        }
+
+        /* ===== TRIMSALON ===== */
+        .grooming { background: var(--sage-light); }
+
+        .grooming .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px 64px;
+            align-items: center;
+        }
+
+        .grooming-text p {
+            color: var(--text-light);
+            margin-bottom: 20px;
+        }
+
+        .grooming-text .btn { margin-top: 12px; }
+
+        .grooming-list {
+            list-style: none;
+            background: var(--white);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 12px 36px;
+            grid-column: 1 / -1;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0 36px;
+        }
+
+        .grooming-list li {
+            display: flex;
+            gap: 16px;
+            padding: 24px 0;
+        }
+
+        .grooming-list .icon {
+            font-size: 1.8rem;
+            line-height: 1.2;
+            flex-shrink: 0;
+        }
+
+        .grooming-list h3 {
+            font-size: 1.15rem;
+            color: var(--dark-brown);
+            margin-bottom: 4px;
+        }
+
+        .grooming-list p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+        }
+
+        .before-after {
+            position: relative;
+            aspect-ratio: 738 / 548;
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            cursor: pointer;
+        }
+
+        .before-after img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .before-after .after {
+            opacity: 0;
+            transition: opacity 0.6s ease;
+        }
+
+        .before-after.show-after .after { opacity: 1; }
+
+        .before-after-switch {
+            position: absolute;
+            left: 50%;
+            bottom: 20px;
+            transform: translateX(-50%);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            padding: 4px;
+            background: var(--white);
+            border-radius: 50px;
+            box-shadow: var(--shadow-lg);
+        }
+
+        /* Het bruine bolletje dat meeschuift */
+        .before-after-switch::before {
+            content: '';
+            position: absolute;
+            top: 4px;
+            bottom: 4px;
+            left: 4px;
+            width: calc(50% - 4px);
+            background: var(--golden);
+            border-radius: 50px;
+            transition: transform 0.35s ease;
+        }
+
+        .show-after .before-after-switch::before { transform: translateX(100%); }
+
+        .before-after-switch button {
+            position: relative;
+            min-width: 84px;
+            min-height: 44px;
+            border: none;
+            background: none;
+            border-radius: 50px;
+            font-family: inherit;
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--text-light);
+            cursor: pointer;
+            transition: color 0.35s;
+        }
+
+        .before-after-switch button[aria-pressed="true"] { color: var(--white); }
+
+        .before-after-switch button:focus-visible {
+            outline: 3px solid var(--dark-brown);
+            outline-offset: 2px;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .before-after .after,
+            .before-after-switch::before,
+            .before-after-switch button { transition: none; }
+        }
+
+        @media (max-width: 992px) {
+            .grooming .container { grid-template-columns: 1fr; gap: 40px; }
+            .grooming-list { grid-template-columns: 1fr; }
+            .grooming-list li + li { border-top: 1px solid var(--sage-light); }
+        }
+
+        @media (max-width: 768px) {
+            .grooming { scroll-margin-top: 32px; }
+        }
+
+        /* Tablet: menu op één regel houden */
+        @media (min-width: 769px) and (max-width: 992px) {
+            .nav-links { gap: 16px; }
+            .nav-links a { font-size: 0.88rem; white-space: nowrap; }
+            .nav-cta { padding: 10px 16px; }
+        }
+
+        @media (max-width: 480px) {
+            .grooming-list { padding: 8px 24px; }
+            .before-after-switch { bottom: 8px; padding: 3px; }
+            .before-after-switch::before { top: 3px; bottom: 3px; left: 3px; width: calc(50% - 3px); }
+            .before-after-switch button { min-width: 72px; min-height: 40px; }
         }
 
         /* ===== FEATURES / WHY CHOOSE ===== */
@@ -1430,6 +1586,7 @@
             <ul class="nav-links" id="navLinks">
                 <li><a href="#over">Over Mel</a></li>
                 <li><a href="#diensten">Diensten</a></li>
+                <li><a href="#trimsalon">Trimsalon</a></li>
                 <li><a href="#waarom">Waarom Mel</a></li>
                 <li><a href="#prijzen">Prijzen</a></li>
                 <li><a href="#reviews">Reviews</a></li>
@@ -1682,6 +1839,53 @@
                     </div>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <!-- TRIMSALON -->
+    <section class="grooming" id="trimsalon">
+        <div class="container">
+            <div class="grooming-text">
+                <span class="section-label">&#9986;&#65039; Nieuw: trimsalon</span>
+                <h2 class="section-title">Je hond laten wassen en trimmen</h2>
+                <p>
+                    Naast opvang en oppas kan je hond nu ook bij Mel terecht voor een
+                    wasbeurt of een trimbeurt. We volgden hiervoor een bijscholing
+                    en hebben een eigen trimsalon ingericht.
+                </p>
+                <a href="#contact" class="btn btn-primary">Maak een afspraak</a>
+            </div>
+            <div class="before-after" id="beforeAfter">
+                <img src="trim-voor.webp" alt="Hondje met lange, warrige vacht v&oacute;&oacute;r de trimbeurt" width="738" height="548" loading="lazy">
+                <img class="after" src="trim-na.webp" alt="Hetzelfde hondje met korte, verzorgde vacht na de trimbeurt" width="738" height="548" loading="lazy">
+                <div class="before-after-switch" role="group" aria-label="Foto voor of na de trimbeurt">
+                    <button type="button" data-after="false" aria-pressed="true">Voor</button>
+                    <button type="button" data-after="true" aria-pressed="false">Na</button>
+                </div>
+            </div>
+            <ul class="grooming-list">
+                <li>
+                    <span class="icon" aria-hidden="true">&#128705;</span>
+                    <div>
+                        <h3>Wassen</h3>
+                        <p>Een wasbeurt in ons trimsalon, zodat je hond weer fris naar huis gaat.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="icon" aria-hidden="true">&#9986;&#65039;</span>
+                    <div>
+                        <h3>Trimmen</h3>
+                        <p>Een trimbeurt voor een verzorgde vacht. Vertel ons gerust wat je graag wilt.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="icon" aria-hidden="true">&#128172;</span>
+                    <div>
+                        <h3>Prijs op aanvraag</h3>
+                        <p>Bel of mail met het ras en de grootte van je hond.</p>
+                    </div>
+                </li>
+            </ul>
         </div>
     </section>
 
@@ -1950,6 +2154,7 @@
                         <li><a href="#diensten">Oppas aan huis</a></li>
                         <li><a href="#diensten">Haal- &amp; brengservice</a></li>
                         <li><a href="#diensten">Dagopvang</a></li>
+                        <li><a href="#trimsalon">Trimsalon</a></li>
                     </ul>
                 </div>
                 <div>
@@ -2034,6 +2239,38 @@
             el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
             observer.observe(el);
         });
+
+        // ===== TRIMSALON VOOR / NA =====
+        (function() {
+            var box = document.getElementById('beforeAfter');
+            var buttons = box.querySelectorAll('button');
+            var timer = null;
+            var touched = false;
+
+            function show(after) {
+                box.classList.toggle('show-after', after);
+                buttons.forEach(function(b) {
+                    b.setAttribute('aria-pressed', String((b.dataset.after === 'true') === after));
+                });
+            }
+
+            // Klik op een knop kiest die foto, klik op de foto zelf wisselt
+            box.addEventListener('click', function(e) {
+                touched = true;
+                clearTimeout(timer);
+                var btn = e.target.closest('button');
+                show(btn ? btn.dataset.after === 'true' : !box.classList.contains('show-after'));
+            });
+
+            // Toon het resultaat een keer vanzelf zodra de foto in beeld is
+            if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            var seen = new IntersectionObserver(function(entries) {
+                if (!entries[0].isIntersecting) return;
+                seen.disconnect();
+                if (!touched) timer = setTimeout(function() { show(true); }, 1800);
+            }, { threshold: 0.6 });
+            seen.observe(box);
+        })();
 
         // ===== INFINITE CAROUSEL FACTORY =====
         function initInfiniteCarousel(config) {
